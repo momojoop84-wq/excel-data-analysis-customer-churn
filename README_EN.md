@@ -1,3 +1,4 @@
+[🇫🇷 Français](README.md) | 🇬🇧 English
 # Customer Churn Analysis
 
 ## Project Overview
