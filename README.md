@@ -1,3 +1,4 @@
+🇫🇷 Français | [🇬🇧 English](README_EN.md)
 # Analyse de l'attrition des clients – Customer Churn
 
 ## Présentation du projet
