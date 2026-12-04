@@ -75,6 +75,11 @@ Il s'agit d'un projet pédagogique basé sur une étude de cas DataCamp et un je
 
 Parcours terminé en décembre 2026.
 
+## Aperçu du tableau de bord
+
+![Tableau de bord – Analyse de l'attrition](images/dashboard-kpi.png)
+
+[📥 Télécharger le fichier Excel](03_Dashboard/3_1_adding_kpis.xlsx)
 ---
 
 *Projet réalisé dans le cadre du développement de compétences en analyse de données et en Business Intelligence.*

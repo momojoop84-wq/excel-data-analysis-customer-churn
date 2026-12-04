@@ -72,6 +72,11 @@ This is an educational project based on a DataCamp case study and a fictional da
 
 Track completed in December 2026.
 
+## Dashboard Preview
+
+![Customer Churn Dashboard](images/dashboard-kpi.png)
+
+[📥 Download the Excel workbook](03_Dashboard/3_1_adding_kpis.xlsx)
 ---
 
 *Project developed to strengthen practical skills in data analysis and business intelligence.*
